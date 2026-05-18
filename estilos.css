@@ -1,0 +1,188 @@
+body{
+    background-color: #f3e8ff;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap:25px; /* Este valor controla la separación entre los enlaces*/
+    padding: 0;
+    margin-top: 20px;
+} 
+
+nav ul li a{
+    text-decoration: none;
+    color:#7a3db8;
+    color: #1f3c88;
+    font-weight:bold;
+    font-size:18px;
+}
+
+nav ul li a:hover{
+    color:#7a3db8;
+}
+.logo{
+    text-align: center;
+    margin-top: 20px;
+}
+.logo img{
+    width: 150px;
+}
+    
+ h1{
+    text-align:center;
+    margin-top: 40px;
+    color:#4a1f6f;
+}
+h2{
+    text-align: center;
+    margin-top: 30px;
+    color:#b57be6;
+}
+
+.contenedor-libros{
+    display: flex;
+    gap:20px;/*Este valor controla la separación entre las imágenes de los libros*/
+    justify-content: center;/*Este valor centra las imágenes*/
+    margin-top: 20px;
+}
+.libro1 img{
+    width: 200px;
+}
+
+.libro2 img{
+    width: 200px;
+}
+.libro3 img{
+    width: 200px;
+}
+.libro4 img{
+    width: 200px;
+}
+
+#busqueda{
+    width: 60%;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f7f4fb;
+    border-radius: 10px;
+}
+
+
+#busqueda input,
+#busqueda select{
+    width: 100%;
+    padding: 10px;
+    padding-right: 1px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+}
+
+#busqueda button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #7a3db8;
+    color: white;
+    border: white;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#busqueda button:hover{
+    background-color: #4a1f6f;
+}
+
+#tabla-resultados{
+ width: 80%;
+ margin: 30px auto;
+ border-collapse: collapse;
+ background-color: white;
+ border-radius: 10px;
+ 
+}
+
+#tabla-resultados th{
+    background-color: #7a3db8;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 16px;
+}
+
+#tabla-resultados td{
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+#tabla-resultados tr:hover{
+    background-color: #f3eaff;
+}
+
+form{
+    background: #f3e8ff;
+    width: 60%;
+    padding: 25px 50px;
+    max-width: 500px;
+    margin: 40px auto;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+form label{
+    display: block;
+    margin-top:10px;
+    font-weight: bold;
+    color:#4a148c;
+}
+
+input, textarea,select{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    border: 1px solid #b39ddb;
+    font-size: 15px;
+}
+
+button{
+    background-color: #7e57c2;;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100px;
+    margin-top: 20px;
+
+}
+
+button:hover{
+    background-color: #5e35b1;;
+}
+
+ #tabla-resultados{
+    background:white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th{
+    background-color:#7e57c2;
+    color: white;
+    padding: 10px;
+}
+
+td{
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
